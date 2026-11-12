@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "925930125915",
+    "project_id": "langargah-ecd0d",
+    "storage_bucket": "langargah-ecd0d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:925930125915:android:82c1b08f2ab077a8899d7e",
+        "android_client_info": {
+          "package_name": "app.langargah.maritime"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7O1_39oQKsSUlVJwuk-Po-nkg060EYzg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:925930125915:android:4ba7a566ea57ae5c899d7e",
+        "android_client_info": {
+          "package_name": "com.zing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7O1_39oQKsSUlVJwuk-Po-nkg060EYzg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

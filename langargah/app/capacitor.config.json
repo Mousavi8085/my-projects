@@ -1,0 +1,10 @@
+{
+  "appId": "app.langargah.maritime",
+  "appName": "لنگرگاه",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false, "backgroundColor": "#06191d" },
+  "server": { "androidScheme": "https" },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 800, "backgroundColor": "#06191d", "showSpinner": false }
+  }
+}

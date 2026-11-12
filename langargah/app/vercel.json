@@ -1,0 +1,10 @@
+{
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/panel", "destination": "/panel/index.html" },
+    { "source": "/panel/((?!assets/|.*\\.).*)", "destination": "/panel/index.html" },
+    { "source": "/((?!assets/|panel/|.*\\.).*)", "destination": "/index.html" }
+  ]
+}

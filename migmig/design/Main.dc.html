@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>میگ‌میگ · شروع</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#13202a}a:hover{color:#b8470a}
+@keyframes mm-drive{0%{transform:translateX(-480px);animation-timing-function:cubic-bezier(.16,.84,.24,1)}23%{transform:translateX(0)}80%{transform:translateX(0);animation-timing-function:cubic-bezier(.55,0,.85,.4)}95%,100%{transform:translateX(600px)}}
+@keyframes mm-pitch{0%,17%{transform:rotate(0)}21%{transform:rotate(1.15deg)}25.5%{transform:rotate(-.38deg)}29%{transform:rotate(.12deg)}32%,80%{transform:rotate(0)}84%{transform:rotate(-.9deg)}92%,100%{transform:rotate(0)}}
+@keyframes mm-idle{0%,100%{transform:translateY(0)}50%{transform:translateY(.6px)}}
+@keyframes mm-dust{0%,6%{opacity:0;transform:translateX(0) scale(.4)}12%{opacity:.75}24%{opacity:0;transform:translateX(-70px) scale(1.7)}100%{opacity:0}}
+@keyframes mm-dust2{0%,80%{opacity:0;transform:translateX(0) scale(.4)}84%{opacity:.7}94%{opacity:0;transform:translateX(-90px) scale(1.9)}100%{opacity:0}}
+@keyframes mm-flash{0%,38.6%{opacity:0}39.4%{opacity:1}41%{opacity:.08}42.4%{opacity:1}45%,100%{opacity:0}}
+@keyframes mm-ask{0%{box-shadow:0 0 0 0 rgba(242,106,18,.45)}100%{box-shadow:0 0 0 14px rgba(242,106,18,0)}}
+.mm-ask{animation:mm-ask 1.4s ease-out infinite}
+@keyframes mm-title{0%,33%{opacity:0;transform:translateY(18px)}40%,84%{opacity:1;transform:translateY(0)}90%,100%{opacity:0;transform:translateY(-8px)}}
+@keyframes mm-sub{0%,37%{opacity:0;transform:translateY(14px)}44%,84%{opacity:1;transform:translateY(0)}90%,100%{opacity:0}}
+@keyframes mm-bar{0%,40%{width:0}78%,100%{width:100%}}
+.mm-car{animation:mm-drive 7s infinite}
+.mm-body{animation:mm-pitch 7s infinite;transform-origin:80% 96%}
+.mm-idle{animation:mm-idle .18s steps(2) infinite}
+.mm-dust{animation:mm-dust 7s infinite}
+.mm-dust2{animation:mm-dust2 7s infinite}
+.mm-flash{animation:mm-flash 7s infinite}
+.mm-title{animation:mm-title 7s infinite}
+.mm-sub{animation:mm-sub 7s infinite}
+.mm-bar{animation:mm-bar 7s infinite}
+@keyframes mm-roll{0%{transform:rotate(-951.4deg);animation-timing-function:cubic-bezier(.16,.84,.24,1)}23%{transform:rotate(0deg)}80%{transform:rotate(0deg);animation-timing-function:cubic-bezier(.55,0,.85,.4)}95%,100%{transform:rotate(1189.2deg)}}
+@keyframes mm-blur{0%,4%{opacity:.9}4.5%{opacity:.72}5.1%{opacity:.52}5.9%{opacity:.31}6.6%{opacity:.16}7.4%{opacity:.03}8%,85.4%{opacity:0}85.8%{opacity:.1}86.7%{opacity:.24}87.5%{opacity:.38}88.2%{opacity:.53}88.8%{opacity:.67}89.4%{opacity:.81}90%,100%{opacity:.9}}
+.mm-roll{animation:mm-roll 7s infinite}
+.mm-blur{animation:mm-blur 7s linear infinite;opacity:0}
+@media (prefers-reduced-motion: reduce){.mm-car,.mm-body,.mm-idle,.mm-dust,.mm-dust2,.mm-flash,.mm-bar,.mm-roll{animation:none}.mm-blur{animation:none;opacity:0}.mm-title,.mm-sub{animation:none;opacity:1}}
+</style>
+</helmet>
+<div ref="{{ setRoot }}" style="width: 390px; height: 844px; position: relative; overflow: hidden; background: linear-gradient(180deg, #fff8ef 0%, #ffeedd 48%, #ffd9b0 100%); font-family: Vazirmatn, Tahoma, sans-serif; color: #13202a">
+  <audio ref="{{ setAudio }}" src="/_blob/371388f3178beab3c6a149f2ff5a3583" preload="auto"></audio>
+  <svg aria-hidden="true" width="390" height="844" viewBox="0 0 390 844" style="position: absolute; inset: 0">
+    <g fill="none" stroke="#ffffff" stroke-linecap="round" opacity="0.75">
+      <path d="M-40 180 L430 60" stroke-width="18"></path>
+      <path d="M120 -20 L60 880" stroke-width="12"></path>
+      <path d="M-30 640 L430 520" stroke-width="26"></path>
+      <path d="M300 -20 L360 880" stroke-width="10"></path>
+      <path d="M-30 330 L190 280 L430 300" stroke-width="8"></path>
+    </g>
+    <g fill="none" stroke="#f6c896" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round" opacity="0.8">
+      <path d="M-30 640 L430 520"></path>
+    </g>
+  </svg>
+
+  <div style="position: absolute; left: 20px; top: 52px; display: flex; align-items: center; gap: 8px; direction: ltr; z-index: 2">
+    <button type="button" class="{{ soundClass }}" onClick="{{ replay }}" aria-label="پخش صدای میگ‌میگ" style="width: 44px; height: 44px; padding: 0; border: 0; border-radius: 22px; background: rgba(255,255,255,0.8); color: #b8470a; display: flex; align-items: center; justify-content: center; cursor: pointer">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7"></path><path d="M18.5 5.5a9 9 0 0 1 0 13"></path></svg>
+    </button>
+    <sc-if value="{{ blocked }}" hint-placeholder-val="{{ false }}">
+      <span style="direction: rtl; font-size: 13px; font-weight: 700; color: #8a4a12; background: rgba(255,255,255,0.72); border-radius: 12px; padding: 6px 10px">برای شنیدن صدا بزنید</span>
+    </sc-if>
+  </div>
+
+  <div style="position: absolute; left: 0; right: 0; top: 112px; display: flex; justify-content: center">
+    <div style="display: flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.72); border-radius: 14px; padding: 6px 14px 8px 10px; font-weight: 800; font-size: 14px; color: #8a4a12">
+      <svg aria-hidden="true" width="26" height="26" viewBox="0 0 100 100"><defs><linearGradient id="mmg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc83a"></stop><stop offset="1" stop-color="#ff6a13"></stop></linearGradient></defs><rect width="100" height="100" rx="26" fill="url(#mmg)"></rect><path d="M12 63 V55 L20 52 H32 L38 40 H52 V52 H75 V63 Z" fill="#fff"></path><circle cx="25" cy="64" r="7.5" fill="#3a1600"></circle><circle cx="63" cy="64" r="7.5" fill="#3a1600"></circle><g stroke="#fff" stroke-width="5" stroke-linecap="round"><line x1="80" y1="40" x2="92" y2="40"></line><line x1="83" y1="51" x2="93" y2="51"></line></g></svg>
+      عسلویه · نخل تقی
+    </div>
+  </div>
+
+  <div style="position: absolute; left: 50%; top: 452px; width: 330px; height: 70px; margin-left: -165px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,255,0.85), rgba(255,255,255,0))"></div>
+
+  <div class="mm-car" style="position: absolute; left: 14px; top: 330px; width: 362px; height: 159px">
+    <div class="mm-dust" style="position: absolute; left: -10px; top: 110px; width: 90px; height: 50px; border-radius: 50%; background: radial-gradient(closest-side, rgba(214,168,118,0.55), rgba(214,168,118,0))"></div>
+    <div class="mm-dust2" style="position: absolute; left: -20px; top: 112px; width: 110px; height: 56px; border-radius: 50%; background: radial-gradient(closest-side, rgba(214,168,118,0.5), rgba(214,168,118,0))"></div>
+    <svg aria-hidden="true" viewBox="0 0 1102 484" width="362" height="159" style="position: absolute; inset: 0; overflow: visible">
+      <defs>
+        <filter id="mmsoft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="14"></feGaussianBlur></filter>
+        <filter id="mmtight" x="-30%" y="-200%" width="160%" height="500%"><feGaussianBlur stdDeviation="5"></feGaussianBlur></filter>
+      </defs>
+      <path d="M70 436 L150 456 L640 486 L965 450 L1015 430 L520 414 Z" fill="rgba(60,30,10,0.42)" filter="url(#mmsoft)"></path>
+      <g fill="rgba(25,14,6,0.65)" filter="url(#mmtight)">
+        <ellipse cx="158" cy="447" rx="58" ry="9"></ellipse>
+        <ellipse cx="640" cy="472" rx="70" ry="10"></ellipse>
+        <ellipse cx="945" cy="443" rx="52" ry="8"></ellipse>
+        <ellipse cx="470" cy="432" rx="44" ry="7"></ellipse>
+      </g>
+    </svg>
+    <div class="mm-body" style="position: absolute; inset: 0">
+      <div class="mm-idle" style="position: absolute; inset: 0">
+        <img src="/_blob/2e2bc9676d08175a4ba83724bb53ac20" alt="وانت پراید سفید با پلاک ایران" style="position: absolute; inset: 0; width: 362px; height: 159px; filter: saturate(1.04) sepia(0.05)">
+        <div aria-hidden="true" style="position: absolute; left: 26.83px; top: 103.89px; width: 37.67px; height: 37.67px; transform: rotate(87.36deg) scale(1, 0.612)">
+          <img class="mm-roll" src="/_blob/eaa102b37c4e6d0b6494fd19e15857d4" alt="" style="position: absolute; inset: 0; width: 37.67px; height: 37.67px; filter: saturate(1.04) sepia(0.05)">
+          <img class="mm-blur" src="/_blob/a1a703dc4ea01ddb2595ca19c98fd40a" alt="" style="position: absolute; inset: 0; width: 37.67px; height: 37.67px; filter: saturate(1.04) sepia(0.05)">
+        </div>
+        <div aria-hidden="true" style="position: absolute; left: 187.45px; top: 105.62px; width: 42.27px; height: 42.27px; transform: rotate(79.42deg) scale(1, 0.93)">
+          <img class="mm-roll" src="/_blob/3b718320efd06e9581c0e9605f20f45b" alt="" style="position: absolute; inset: 0; width: 42.27px; height: 42.27px; filter: saturate(1.04) sepia(0.05)">
+          <img class="mm-blur" src="/_blob/dcfcb69d1ab9afe9203637286ff017e2" alt="" style="position: absolute; inset: 0; width: 42.27px; height: 42.27px; filter: saturate(1.04) sepia(0.05)">
+        </div>
+        <div class="mm-flash" style="position: absolute; left: 261px; top: 83px; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,252,235,1), rgba(255,236,170,0.7) 40%, rgba(255,220,140,0)); mix-blend-mode: screen"></div>
+        <div class="mm-flash" style="position: absolute; left: 342px; top: 79px; width: 22px; height: 22px; margin: -11px 0 0 -11px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,252,235,1), rgba(255,236,170,0.7) 40%, rgba(255,220,140,0)); mix-blend-mode: screen"></div>
+      </div>
+    </div>
+  </div>
+
+  <div style="position: absolute; left: 0; right: 0; top: 548px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+    <h1 class="mm-title" style="margin: 0; font-size: 54px; font-weight: 900; line-height: 1.15; color: #f26a12; letter-spacing: 0">میگ‌میگ</h1><p class="mm-sub" style="margin: 0; font-size: 17px; font-weight: 600; color: #5b4636; line-height: 1.8">پراید بار، دمِ درِ شما<br><span style="font-size: 14px; font-weight: 500; color: #7a6352">یه لمس، و وانت پراید راه می‌افته</span></p>
+    
+  </div>
+
+  <div style="position: absolute; left: 0; right: 0; bottom: 64px; display: flex; flex-direction: column; align-items: center; gap: 18px">
+    <div style="width: 120px; height: 4px; border-radius: 2px; background: rgba(184,71,10,0.15); overflow: hidden; direction: ltr">
+      <div class="mm-bar" style="height: 4px; border-radius: 2px; background: #f26a12"></div>
+    </div>
+    <a href="Login.dc.html" style="text-decoration: none; font-size: 15px; font-weight: 700; color: #8a4a12; padding: 12px 22px; border-radius: 14px; background: rgba(255,255,255,0.6)">شروع کنید</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"sound":{"editor":"boolean","default":true},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { blocked: false };
+  }
+  componentDidMount() {
+    // The Mig Mig sound plays once, as the Pride drives in; the beeps land on the headlight flashes.
+    if (this.audio) this.audio.onplaying = () => this.restartScene();
+    this.playSound();
+  }
+  componentWillUnmount() {
+    if (this.audio) this.audio.pause();
+  }
+  restartScene() {
+    if (!this.root || !this.root.getAnimations) return;
+    this.root.getAnimations({ subtree: true }).forEach((a) => { a.currentTime = 0; });
+  }
+  playSound() {
+    const a = this.audio;
+    if (!a || this.props.sound === false) return;
+    a.currentTime = 0;
+    const p = a.play();
+    if (p && p.then) {
+      p.then(() => { if (this.state.blocked) this.setState({ blocked: false }); })
+        .catch((e) => { if (e && e.name === 'NotAllowedError') this.setState({ blocked: true }); });
+    }
+  }
+  renderVals() {
+    return {
+      setRoot: (el) => { this.root = el; },
+      setAudio: (el) => { this.audio = el; },
+      blocked: this.state.blocked && this.props.sound !== false,
+      soundClass: this.state.blocked && this.props.sound !== false ? 'mm-ask' : '',
+      replay: () => { this.restartScene(); this.playSound(); },
+    };
+  }
+}
+</script>
+</body>
+</html>

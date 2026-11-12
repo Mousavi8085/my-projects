@@ -1,0 +1,78 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Home.dc.html": {
+      "h": 1560,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "۴ · خانه",
+      "w": 390,
+      "x": 1410,
+      "y": 0
+    },
+    "Login.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "۲ · ورود",
+      "w": 390,
+      "x": 470,
+      "y": 0
+    },
+    "Main.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "۱ · صفحه‌ی شروع (متحرک)",
+      "w": 390,
+      "x": 0,
+      "y": 0
+    },
+    "Signing.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "۳ · در حال ورود",
+      "w": 390,
+      "x": 940,
+      "y": 0
+    },
+    "Track.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "۵ · پیگیری سفر",
+      "w": 390,
+      "x": 1880,
+      "y": 0
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-09T04:56:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "notes": {
+    "head": {
+      "kind": "title1",
+      "maxW": 2270,
+      "text": "میگ‌میگ · پراید بار — طراحی اپ",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Login.dc.html",
+    "Signing.dc.html",
+    "Home.dc.html",
+    "Track.dc.html"
+  ],
+  "pages": [],
+  "title": "میگ‌میگ · طراحی اپ"
+}

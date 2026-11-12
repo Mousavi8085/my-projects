@@ -1,0 +1,16 @@
+{
+  "name": "لنگرگاه",
+  "short_name": "لنگرگاه",
+  "description": "لنگرگاه — بازار هوشمند شناورها و بار دریایی",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#092a30",
+  "theme_color": "#092a30",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

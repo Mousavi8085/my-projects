@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">لنگرگاه</string>
+    <string name="title_activity_main">لنگرگاه</string>
+    <string name="package_name">app.langargah.maritime</string>
+    <string name="custom_url_scheme">app.langargah.maritime</string>
+</resources>

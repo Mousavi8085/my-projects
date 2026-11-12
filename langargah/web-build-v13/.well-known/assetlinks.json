@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": { "namespace": "android_app", "package_name": "app.langargah.maritime", "sha256_cert_fingerprints": ["17:C0:AD:59:02:2D:EC:64:DD:DF:A7:81:15:3C:50:09:5A:C9:2D:63:21:04:94:B1:70:92:8B:0E:E3:A8:70:B7"] }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": { "namespace": "android_app", "package_name": "app.vercel.anchorage_distzipchat4.twa", "sha256_cert_fingerprints": ["17:C0:AD:59:02:2D:EC:64:DD:DF:A7:81:15:3C:50:09:5A:C9:2D:63:21:04:94:B1:70:92:8B:0E:E3:A8:70:B7"] }
+  }
+]

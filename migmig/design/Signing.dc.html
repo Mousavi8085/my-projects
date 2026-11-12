@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>میگ‌میگ · در حال ورود</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#13202a}a:hover{color:#b8470a}
+@keyframes sg-road{from{transform:translateX(0)}to{transform:translateX(-60px)}}
+@keyframes sg-bump{0%,100%{transform:translateY(0)}30%{transform:translateY(-1.4px)}60%{transform:translateY(.4px)}}
+@keyframes sg-speed{0%{opacity:0;transform:translateX(30px)}30%{opacity:.9}100%{opacity:0;transform:translateX(-60px)}}
+@keyframes sg-dot{0%,80%,100%{opacity:.25}40%{opacity:1}}
+.sg-road{animation:sg-road .45s linear infinite}
+.sg-bump{animation:sg-bump .6s ease-in-out infinite}
+.sg-speed{animation:sg-speed .9s linear infinite}
+.sg-speed2{animation:sg-speed .9s linear .3s infinite}
+.sg-speed3{animation:sg-speed .9s linear .6s infinite}
+.sg-d1{animation:sg-dot 1.2s infinite}.sg-d2{animation:sg-dot 1.2s .2s infinite}.sg-d3{animation:sg-dot 1.2s .4s infinite}
+@keyframes sg-spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.sg-spin{animation:sg-spin .98s linear infinite}
+@media (prefers-reduced-motion: reduce){.sg-road,.sg-bump,.sg-speed,.sg-speed2,.sg-speed3,.sg-d1,.sg-d2,.sg-d3,.sg-spin{animation:none}}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #f6f3ef; font-family: Vazirmatn, Tahoma, sans-serif; color: #13202a">
+  <div aria-hidden="true" style="position: absolute; inset: -20px; filter: blur(10px); opacity: 0.9">
+    <div style="height: 300px; border-radius: 0 0 34px 34px; background: linear-gradient(160deg, #ffb24a, #ff7a1e)"></div>
+    <div style="margin: -40px 36px 0; height: 56px; border-radius: 18px; background: #ffffff"></div>
+    <div style="display: flex; gap: 14px; margin: 30px 36px 0">
+      <div style="flex: 1; height: 86px; border-radius: 18px; background: #ffe8d0"></div><div style="flex: 1; height: 86px; border-radius: 18px; background: #e9eef2"></div><div style="flex: 1; height: 86px; border-radius: 18px; background: #e9eef2"></div>
+    </div>
+    <div style="margin: 30px 36px 0; height: 140px; border-radius: 22px; background: #ffffff"></div>
+    <div style="margin: 18px 36px 0; height: 140px; border-radius: 22px; background: #ffffff"></div>
+  </div>
+  <div style="position: absolute; inset: 0; background: rgba(255,250,244,0.55)"></div>
+
+  <a href="Home.dc.html" style="position: absolute; left: 24px; right: 24px; top: 250px; display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 30px 0 30px; border-radius: 30px; background: rgba(255,255,255,0.86); box-shadow: 0 24px 60px rgba(120,60,10,0.18); text-decoration: none; color: #13202a">
+    <div style="position: relative; width: 300px; height: 150px; overflow: hidden">
+      <div style="position: absolute; left: 0; right: 0; top: 128px; height: 3px; overflow: hidden">
+        <div class="sg-road" style="width: 420px; height: 3px; background: repeating-linear-gradient(90deg, #f0b47a 0 30px, transparent 30px 60px)"></div>
+      </div>
+      <div class="sg-speed" style="position: absolute; left: 4px; top: 70px; width: 44px; height: 3px; border-radius: 2px; background: #f4a55a"></div>
+      <div class="sg-speed2" style="position: absolute; left: 0; top: 88px; width: 30px; height: 3px; border-radius: 2px; background: #f4a55a"></div>
+      <div class="sg-speed3" style="position: absolute; left: 10px; top: 104px; width: 38px; height: 3px; border-radius: 2px; background: #f4a55a"></div>
+      <div style="position: absolute; left: 32px; top: 12px; width: 260px; height: 114px">
+        <svg aria-hidden="true" viewBox="0 0 1102 484" width="260" height="114" style="position: absolute; inset: 0; overflow: visible">
+          <defs>
+            <filter id="sgsoft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="14"></feGaussianBlur></filter>
+            <filter id="sgtight" x="-30%" y="-200%" width="160%" height="500%"><feGaussianBlur stdDeviation="5"></feGaussianBlur></filter>
+          </defs>
+          <path d="M70 436 L150 456 L640 486 L965 450 L1015 430 L520 414 Z" fill="rgba(70,35,8,0.38)" filter="url(#sgsoft)"></path>
+          <g fill="rgba(30,14,4,0.6)" filter="url(#sgtight)">
+            <ellipse cx="158" cy="447" rx="58" ry="9"></ellipse><ellipse cx="640" cy="472" rx="70" ry="10"></ellipse><ellipse cx="945" cy="443" rx="52" ry="8"></ellipse><ellipse cx="470" cy="432" rx="44" ry="7"></ellipse>
+          </g>
+        </svg>
+        <div class="sg-bump" style="position: absolute; inset: 0">
+          <img src="/_blob/2e2bc9676d08175a4ba83724bb53ac20" alt="وانت پراید در حرکت" style="position: absolute; inset: 0; width: 260px; height: 114px; filter: saturate(1.04) sepia(0.05)">
+          <div aria-hidden="true" style="position: absolute; left: 19.27px; top: 74.62px; width: 27.05px; height: 27.05px; transform: rotate(87.36deg) scale(1, 0.612)">
+            <img class="sg-spin" src="/_blob/eaa102b37c4e6d0b6494fd19e15857d4" alt="" style="position: absolute; inset: 0; width: 27.05px; height: 27.05px; filter: saturate(1.04) sepia(0.05)">
+          </div>
+          <div aria-hidden="true" style="position: absolute; left: 134.64px; top: 75.86px; width: 30.36px; height: 30.36px; transform: rotate(79.42deg) scale(1, 0.93)">
+            <img class="sg-spin" src="/_blob/3b718320efd06e9581c0e9605f20f45b" alt="" style="position: absolute; inset: 0; width: 30.36px; height: 30.36px; filter: saturate(1.04) sepia(0.05)">
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="display: flex; align-items: center; gap: 6px; font-size: 18px; font-weight: 800">
+      در حال ورود
+      <span class="sg-d1" style="width: 6px; height: 6px; border-radius: 50%; background: #ff7a1e"></span><span class="sg-d2" style="width: 6px; height: 6px; border-radius: 50%; background: #ff7a1e"></span><span class="sg-d3" style="width: 6px; height: 6px; border-radius: 50%; background: #ff7a1e"></span>
+    </div>
+    <span style="font-size: 14px; color: #66727c">پراید‌های نزدیکت رو پیدا می‌کنیم</span>
+  </a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

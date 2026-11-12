@@ -1,0 +1,10 @@
+{
+  "description": "Provides a simple and intuitive platform for users to communicate and exchange greetings in Arabic, enhancing social interaction and connection.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

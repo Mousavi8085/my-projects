@@ -1,0 +1,20 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Secrets: never commit these
+.env
+.env.local
+*.keystore
+*.jks
+keystore.properties
+*adminsdk*.json
+*service-account*.json
+*.pem
+*.p12
+
+# Local/OS files
+local.properties
+.DS_Store
+Thumbs.db
+*.log
