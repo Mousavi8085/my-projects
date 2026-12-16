@@ -1,0 +1,8 @@
+{
+  "name": "gde-skachat",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/account-pool-experiment.mjs"
+  }
+}
